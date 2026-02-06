@@ -1,0 +1,133 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "palette": [
+        { "slug": "background", "color": "#0c0c0c", "name": "Background" },
+        { "slug": "surface", "color": "#141414", "name": "Surface" },
+        { "slug": "card-border", "color": "#222222", "name": "Card Border" },
+        { "slug": "primary", "color": "#facc15", "name": "Primary" },
+        { "slug": "text-primary", "color": "#e5e5e5", "name": "Text Primary" },
+        { "slug": "text-muted", "color": "#999999", "name": "Text Muted" },
+        { "slug": "light-section", "color": "#f5f5f0", "name": "Light Section" },
+        { "slug": "dark-text", "color": "#0c0c0c", "name": "Dark Text" }
+      ],
+      "gradients": [],
+      "defaultPalette": false,
+      "defaultGradients": false
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+          "slug": "system",
+          "name": "System"
+        },
+        {
+          "fontFamily": "ui-monospace, 'SF Mono', Menlo, Consolas, monospace",
+          "slug": "monospace",
+          "name": "Monospace"
+        }
+      ],
+      "fontSizes": [
+        { "slug": "small", "size": "0.875rem", "name": "Small" },
+        { "slug": "medium", "size": "1rem", "name": "Medium" },
+        { "slug": "large", "size": "1.25rem", "name": "Large" },
+        { "slug": "x-large", "size": "1.5rem", "name": "X-Large" },
+        { "slug": "xx-large", "size": "2.5rem", "name": "XX-Large" },
+        { "slug": "huge", "size": "3.5rem", "name": "Huge" }
+      ]
+    },
+    "layout": {
+      "contentSize": "960px",
+      "wideSize": "1200px"
+    },
+    "spacing": {
+      "units": ["px", "em", "rem", "vh", "vw", "%"],
+      "spacingSizes": [
+        { "slug": "10", "size": "0.5rem", "name": "XS" },
+        { "slug": "20", "size": "1rem", "name": "S" },
+        { "slug": "30", "size": "1.5rem", "name": "M" },
+        { "slug": "40", "size": "2rem", "name": "L" },
+        { "slug": "50", "size": "3rem", "name": "XL" },
+        { "slug": "60", "size": "4rem", "name": "XXL" },
+        { "slug": "70", "size": "6rem", "name": "Huge" },
+        { "slug": "80", "size": "8rem", "name": "Massive" }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#0c0c0c",
+      "text": "#e5e5e5"
+    },
+    "typography": {
+      "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+      "fontSize": "1rem",
+      "lineHeight": "1.6"
+    },
+    "spacing": {
+      "blockGap": "1.5rem"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontWeight": "800",
+          "letterSpacing": "-0.04em",
+          "lineHeight": "1.1"
+        },
+        "color": {
+          "text": "#e5e5e5"
+        }
+      },
+      "h1": {
+        "typography": {
+          "fontSize": "3.5rem"
+        }
+      },
+      "h2": {
+        "typography": {
+          "fontSize": "2.5rem"
+        }
+      },
+      "h3": {
+        "typography": {
+          "fontSize": "1.5rem"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "#facc15"
+        },
+        ":hover": {
+          "color": {
+            "text": "#e5e5e5"
+          }
+        }
+      },
+      "button": {
+        "color": {
+          "background": "#facc15",
+          "text": "#0c0c0c"
+        },
+        "border": {
+          "radius": "0px"
+        },
+        "typography": {
+          "fontWeight": "700",
+          "fontSize": "0.875rem",
+          "letterSpacing": "0.02em"
+        }
+      }
+    }
+  },
+  "templateParts": [
+    { "name": "header", "title": "Header", "area": "header" },
+    { "name": "footer", "title": "Footer", "area": "footer" }
+  ],
+  "customTemplates": [
+    { "name": "front-page", "title": "Front Page", "postTypes": ["page"] }
+  ]
+}
